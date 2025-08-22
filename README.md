@@ -1,0 +1,2 @@
+# Minimalstore
+Created with CodeSandbox
